@@ -1,0 +1,1213 @@
+[
+  {
+    "cycle": 1,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 85.9,
+    "timestamp": "2026-04-03T14:44:19Z"
+  },
+  {
+    "cycle": 1,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 82.8,
+    "timestamp": "2026-04-03T14:48:36Z"
+  },
+  {
+    "cycle": 2,
+    "learned": 0,
+    "errors": 5,
+    "elapsed_sec": 24770.9,
+    "timestamp": "2026-04-03T22:46:50Z"
+  },
+  {
+    "cycle": 3,
+    "learned": 3,
+    "errors": 4,
+    "elapsed_sec": 25380.4,
+    "timestamp": "2026-04-04T06:53:28Z"
+  },
+  {
+    "cycle": 4,
+    "learned": 4,
+    "errors": 1,
+    "elapsed_sec": 3861.7,
+    "timestamp": "2026-04-04T08:30:03Z"
+  },
+  {
+    "cycle": 5,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 96.5,
+    "timestamp": "2026-04-04T09:01:39Z"
+  },
+  {
+    "cycle": 6,
+    "learned": 9,
+    "errors": 1,
+    "elapsed_sec": 2990.5,
+    "timestamp": "2026-04-04T10:31:04Z"
+  },
+  {
+    "cycle": 7,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 71.7,
+    "timestamp": "2026-04-04T11:02:16Z"
+  },
+  {
+    "cycle": 8,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 211.0,
+    "timestamp": "2026-04-04T11:35:47Z"
+  },
+  {
+    "cycle": 1,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 75.8,
+    "timestamp": "2026-04-04T11:46:56Z"
+  },
+  {
+    "cycle": 2,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 223.5,
+    "timestamp": "2026-04-04T12:20:39Z"
+  },
+  {
+    "cycle": 3,
+    "learned": 7,
+    "errors": 0,
+    "elapsed_sec": 318.7,
+    "timestamp": "2026-04-04T12:55:58Z"
+  },
+  {
+    "cycle": 4,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 220.5,
+    "timestamp": "2026-04-04T13:29:38Z"
+  },
+  {
+    "cycle": 5,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 83.2,
+    "timestamp": "2026-04-04T14:01:01Z"
+  },
+  {
+    "cycle": 6,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 460.0,
+    "timestamp": "2026-04-04T14:38:41Z"
+  },
+  {
+    "cycle": 7,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 81.7,
+    "timestamp": "2026-04-04T15:10:03Z"
+  },
+  {
+    "cycle": 1,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 100.6,
+    "timestamp": "2026-04-10T07:46:44Z"
+  },
+  {
+    "cycle": 2,
+    "learned": 4,
+    "errors": 1,
+    "elapsed_sec": 354.4,
+    "timestamp": "2026-04-10T08:22:39Z"
+  },
+  {
+    "cycle": 3,
+    "learned": 6,
+    "errors": 1,
+    "elapsed_sec": 510.7,
+    "timestamp": "2026-04-10T09:02:34Z"
+  },
+  {
+    "cycle": 4,
+    "learned": 0,
+    "errors": 5,
+    "elapsed_sec": 11760.3,
+    "timestamp": "2026-04-10T13:01:12Z"
+  },
+  {
+    "cycle": 5,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 85.4,
+    "timestamp": "2026-04-10T13:32:38Z"
+  },
+  {
+    "cycle": 6,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 471.2,
+    "timestamp": "2026-04-10T14:10:29Z"
+  },
+  {
+    "cycle": 7,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 93.1,
+    "timestamp": "2026-04-10T14:42:02Z"
+  },
+  {
+    "cycle": 8,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 291.8,
+    "timestamp": "2026-04-10T15:16:54Z"
+  },
+  {
+    "cycle": 9,
+    "learned": 3,
+    "errors": 4,
+    "elapsed_sec": 5218.7,
+    "timestamp": "2026-04-10T17:28:58Z"
+  },
+  {
+    "cycle": 10,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 224.5,
+    "timestamp": "2026-04-10T18:02:42Z"
+  },
+  {
+    "cycle": 11,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 87.1,
+    "timestamp": "2026-04-10T18:34:09Z"
+  },
+  {
+    "cycle": 12,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 440.5,
+    "timestamp": "2026-04-10T19:11:30Z"
+  },
+  {
+    "cycle": 13,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 84.2,
+    "timestamp": "2026-04-10T19:42:54Z"
+  },
+  {
+    "cycle": 14,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 214.8,
+    "timestamp": "2026-04-10T20:16:29Z"
+  },
+  {
+    "cycle": 15,
+    "learned": 7,
+    "errors": 0,
+    "elapsed_sec": 322.4,
+    "timestamp": "2026-04-10T20:51:51Z"
+  },
+  {
+    "cycle": 16,
+    "learned": 0,
+    "errors": 5,
+    "elapsed_sec": 9916.7,
+    "timestamp": "2026-04-11T00:22:50Z"
+  },
+  {
+    "cycle": 17,
+    "learned": 1,
+    "errors": 1,
+    "elapsed_sec": 2690.7,
+    "timestamp": "2026-04-11T01:40:18Z"
+  },
+  {
+    "cycle": 18,
+    "learned": 4,
+    "errors": 6,
+    "elapsed_sec": 11672.5,
+    "timestamp": "2026-04-11T05:28:06Z"
+  },
+  {
+    "cycle": 19,
+    "learned": 1,
+    "errors": 1,
+    "elapsed_sec": 2447.7,
+    "timestamp": "2026-04-11T06:44:51Z"
+  },
+  {
+    "cycle": 20,
+    "learned": 0,
+    "errors": 5,
+    "elapsed_sec": 7982.6,
+    "timestamp": "2026-04-11T09:32:07Z"
+  },
+  {
+    "cycle": 21,
+    "learned": 2,
+    "errors": 5,
+    "elapsed_sec": 11108.4,
+    "timestamp": "2026-04-11T13:21:41Z"
+  },
+  {
+    "cycle": 22,
+    "learned": 4,
+    "errors": 1,
+    "elapsed_sec": 4735.6,
+    "timestamp": "2026-04-11T15:12:10Z"
+  },
+  {
+    "cycle": 23,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 2600.0,
+    "timestamp": "2026-04-11T16:39:09Z"
+  },
+  {
+    "cycle": 24,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 632.1,
+    "timestamp": "2026-04-11T17:19:41Z"
+  },
+  {
+    "cycle": 25,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 89.6,
+    "timestamp": "2026-04-11T17:51:10Z"
+  },
+  {
+    "cycle": 26,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 1172.8,
+    "timestamp": "2026-04-11T18:55:54Z"
+  },
+  {
+    "cycle": 27,
+    "learned": 7,
+    "errors": 0,
+    "elapsed_sec": 331.4,
+    "timestamp": "2026-04-11T19:42:23Z"
+  },
+  {
+    "cycle": 28,
+    "learned": 3,
+    "errors": 2,
+    "elapsed_sec": 3103.8,
+    "timestamp": "2026-04-11T21:11:51Z"
+  },
+  {
+    "cycle": 29,
+    "learned": 1,
+    "errors": 1,
+    "elapsed_sec": 2066.9,
+    "timestamp": "2026-04-11T22:16:18Z"
+  },
+  {
+    "cycle": 30,
+    "learned": 8,
+    "errors": 2,
+    "elapsed_sec": 2462.8,
+    "timestamp": "2026-04-11T23:41:31Z"
+  },
+  {
+    "cycle": 31,
+    "learned": 1,
+    "errors": 1,
+    "elapsed_sec": 345.0,
+    "timestamp": "2026-04-12T00:23:23Z"
+  },
+  {
+    "cycle": 32,
+    "learned": 4,
+    "errors": 1,
+    "elapsed_sec": 1141.0,
+    "timestamp": "2026-04-12T01:16:58Z"
+  },
+  {
+    "cycle": 33,
+    "learned": 6,
+    "errors": 1,
+    "elapsed_sec": 1211.6,
+    "timestamp": "2026-04-12T02:13:46Z"
+  },
+  {
+    "cycle": 34,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 209.6,
+    "timestamp": "2026-04-12T02:47:16Z"
+  },
+  {
+    "cycle": 35,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 87.5,
+    "timestamp": "2026-04-12T03:18:43Z"
+  },
+  {
+    "cycle": 36,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 449.4,
+    "timestamp": "2026-04-12T03:56:12Z"
+  },
+  {
+    "cycle": 37,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 3992.8,
+    "timestamp": "2026-04-12T05:37:24Z"
+  },
+  {
+    "cycle": 38,
+    "learned": 0,
+    "errors": 5,
+    "elapsed_sec": 12824.4,
+    "timestamp": "2026-04-12T09:49:31Z"
+  },
+  {
+    "cycle": 39,
+    "learned": 0,
+    "errors": 7,
+    "elapsed_sec": 15519.8,
+    "timestamp": "2026-04-12T14:38:11Z"
+  },
+  {
+    "cycle": 40,
+    "learned": 0,
+    "errors": 5,
+    "elapsed_sec": 2631.8,
+    "timestamp": "2026-04-12T16:08:07Z"
+  },
+  {
+    "cycle": 41,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 1707.8,
+    "timestamp": "2026-04-12T17:09:08Z"
+  },
+  {
+    "cycle": 42,
+    "learned": 0,
+    "errors": 10,
+    "elapsed_sec": 12598.6,
+    "timestamp": "2026-04-12T21:13:09Z"
+  },
+  {
+    "cycle": 43,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 1674.8,
+    "timestamp": "2026-04-12T22:14:09Z"
+  },
+  {
+    "cycle": 44,
+    "learned": 0,
+    "errors": 5,
+    "elapsed_sec": 4673.7,
+    "timestamp": "2026-04-13T00:05:40Z"
+  },
+  {
+    "cycle": 45,
+    "learned": 0,
+    "errors": 7,
+    "elapsed_sec": 5171.9,
+    "timestamp": "2026-04-13T02:15:31Z"
+  },
+  {
+    "cycle": 46,
+    "learned": 0,
+    "errors": 5,
+    "elapsed_sec": 132.4,
+    "timestamp": "2026-04-13T02:59:32Z"
+  },
+  {
+    "cycle": 47,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 3787.8,
+    "timestamp": "2026-04-13T04:37:11Z"
+  },
+  {
+    "cycle": 48,
+    "learned": 0,
+    "errors": 10,
+    "elapsed_sec": 3806.8,
+    "timestamp": "2026-04-13T06:13:21Z"
+  },
+  {
+    "cycle": 49,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 3310.5,
+    "timestamp": "2026-04-13T07:52:29Z"
+  },
+  {
+    "cycle": 50,
+    "learned": 0,
+    "errors": 5,
+    "elapsed_sec": 3476.2,
+    "timestamp": "2026-04-13T09:27:52Z"
+  },
+  {
+    "cycle": 51,
+    "learned": 4,
+    "errors": 3,
+    "elapsed_sec": 7406.6,
+    "timestamp": "2026-04-13T12:15:52Z"
+  },
+  {
+    "cycle": 52,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 254.6,
+    "timestamp": "2026-04-13T12:50:06Z"
+  },
+  {
+    "cycle": 53,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 86.5,
+    "timestamp": "2026-04-13T13:21:33Z"
+  },
+  {
+    "cycle": 54,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 500.9,
+    "timestamp": "2026-04-13T13:59:54Z"
+  },
+  {
+    "cycle": 55,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 93.7,
+    "timestamp": "2026-04-13T14:31:27Z"
+  },
+  {
+    "cycle": 56,
+    "learned": 4,
+    "errors": 1,
+    "elapsed_sec": 242.9,
+    "timestamp": "2026-04-13T15:05:30Z"
+  },
+  {
+    "cycle": 57,
+    "learned": 5,
+    "errors": 2,
+    "elapsed_sec": 315.4,
+    "timestamp": "2026-04-13T15:40:46Z"
+  },
+  {
+    "cycle": 58,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 221.1,
+    "timestamp": "2026-04-13T16:14:27Z"
+  },
+  {
+    "cycle": 59,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 96.3,
+    "timestamp": "2026-04-13T16:46:03Z"
+  },
+  {
+    "cycle": 60,
+    "learned": 8,
+    "errors": 2,
+    "elapsed_sec": 470.1,
+    "timestamp": "2026-04-13T17:34:56Z"
+  },
+  {
+    "cycle": 61,
+    "learned": 1,
+    "errors": 1,
+    "elapsed_sec": 1029.0,
+    "timestamp": "2026-04-13T18:27:24Z"
+  },
+  {
+    "cycle": 62,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 236.0,
+    "timestamp": "2026-04-13T19:12:37Z"
+  },
+  {
+    "cycle": 63,
+    "learned": 5,
+    "errors": 2,
+    "elapsed_sec": 2196.7,
+    "timestamp": "2026-04-13T20:24:34Z"
+  },
+  {
+    "cycle": 64,
+    "learned": 4,
+    "errors": 1,
+    "elapsed_sec": 1127.3,
+    "timestamp": "2026-04-13T21:26:30Z"
+  },
+  {
+    "cycle": 65,
+    "learned": 1,
+    "errors": 1,
+    "elapsed_sec": 1122.9,
+    "timestamp": "2026-04-13T22:27:16Z"
+  },
+  {
+    "cycle": 66,
+    "learned": 8,
+    "errors": 2,
+    "elapsed_sec": 2599.2,
+    "timestamp": "2026-04-13T23:54:45Z"
+  },
+  {
+    "cycle": 67,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 82.0,
+    "timestamp": "2026-04-14T00:29:29Z"
+  },
+  {
+    "cycle": 68,
+    "learned": 3,
+    "errors": 2,
+    "elapsed_sec": 219.6,
+    "timestamp": "2026-04-14T01:16:41Z"
+  },
+  {
+    "cycle": 69,
+    "learned": 7,
+    "errors": 0,
+    "elapsed_sec": 332.0,
+    "timestamp": "2026-04-14T01:52:13Z"
+  },
+  {
+    "cycle": 70,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 217.7,
+    "timestamp": "2026-04-14T02:30:45Z"
+  },
+  {
+    "cycle": 71,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 84.4,
+    "timestamp": "2026-04-14T03:02:10Z"
+  },
+  {
+    "cycle": 72,
+    "learned": 9,
+    "errors": 1,
+    "elapsed_sec": 575.3,
+    "timestamp": "2026-04-14T03:41:45Z"
+  },
+  {
+    "cycle": 73,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 5574.8,
+    "timestamp": "2026-04-14T06:01:41Z"
+  },
+  {
+    "cycle": 74,
+    "learned": 0,
+    "errors": 5,
+    "elapsed_sec": 11531.5,
+    "timestamp": "2026-04-14T09:51:53Z"
+  },
+  {
+    "cycle": 75,
+    "learned": 7,
+    "errors": 0,
+    "elapsed_sec": 361.4,
+    "timestamp": "2026-04-14T10:27:55Z"
+  },
+  {
+    "cycle": 76,
+    "learned": 3,
+    "errors": 2,
+    "elapsed_sec": 5128.8,
+    "timestamp": "2026-04-14T12:38:23Z"
+  },
+  {
+    "cycle": 77,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 165.8,
+    "timestamp": "2026-04-14T13:11:09Z"
+  },
+  {
+    "cycle": 78,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 584.5,
+    "timestamp": "2026-04-14T13:50:53Z"
+  },
+  {
+    "cycle": 79,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 119.3,
+    "timestamp": "2026-04-14T14:22:52Z"
+  },
+  {
+    "cycle": 80,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 255.5,
+    "timestamp": "2026-04-14T14:57:08Z"
+  },
+  {
+    "cycle": 81,
+    "learned": 7,
+    "errors": 0,
+    "elapsed_sec": 389.0,
+    "timestamp": "2026-04-14T15:33:37Z"
+  },
+  {
+    "cycle": 82,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 286.2,
+    "timestamp": "2026-04-14T16:15:48Z"
+  },
+  {
+    "cycle": 83,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 90.7,
+    "timestamp": "2026-04-14T16:47:19Z"
+  },
+  {
+    "cycle": 84,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 445.8,
+    "timestamp": "2026-04-14T17:32:54Z"
+  },
+  {
+    "cycle": 85,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 1447.2,
+    "timestamp": "2026-04-14T18:36:46Z"
+  },
+  {
+    "cycle": 86,
+    "learned": 2,
+    "errors": 3,
+    "elapsed_sec": 2212.1,
+    "timestamp": "2026-04-14T19:55:18Z"
+  },
+  {
+    "cycle": 87,
+    "learned": 5,
+    "errors": 2,
+    "elapsed_sec": 1292.5,
+    "timestamp": "2026-04-14T20:50:28Z"
+  },
+  {
+    "cycle": 88,
+    "learned": 3,
+    "errors": 2,
+    "elapsed_sec": 2118.9,
+    "timestamp": "2026-04-14T22:05:09Z"
+  },
+  {
+    "cycle": 89,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 126.4,
+    "timestamp": "2026-04-14T22:42:14Z"
+  },
+  {
+    "cycle": 90,
+    "learned": 6,
+    "errors": 4,
+    "elapsed_sec": 3931.5,
+    "timestamp": "2026-04-15T00:21:53Z"
+  },
+  {
+    "cycle": 91,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 83.8,
+    "timestamp": "2026-04-15T00:59:38Z"
+  },
+  {
+    "cycle": 92,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 451.7,
+    "timestamp": "2026-04-15T01:44:06Z"
+  },
+  {
+    "cycle": 93,
+    "learned": 7,
+    "errors": 0,
+    "elapsed_sec": 1757.4,
+    "timestamp": "2026-04-15T02:44:57Z"
+  },
+  {
+    "cycle": 94,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 190.7,
+    "timestamp": "2026-04-15T03:18:07Z"
+  },
+  {
+    "cycle": 95,
+    "learned": 1,
+    "errors": 1,
+    "elapsed_sec": 2164.2,
+    "timestamp": "2026-04-15T04:26:35Z"
+  },
+  {
+    "cycle": 96,
+    "learned": 7,
+    "errors": 3,
+    "elapsed_sec": 4945.7,
+    "timestamp": "2026-04-15T06:23:27Z"
+  },
+  {
+    "cycle": 97,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 714.6,
+    "timestamp": "2026-04-15T07:16:50Z"
+  },
+  {
+    "cycle": 98,
+    "learned": 4,
+    "errors": 1,
+    "elapsed_sec": 3391.1,
+    "timestamp": "2026-04-15T08:50:04Z"
+  },
+  {
+    "cycle": 99,
+    "learned": 4,
+    "errors": 3,
+    "elapsed_sec": 577.3,
+    "timestamp": "2026-04-15T09:32:33Z"
+  },
+  {
+    "cycle": 100,
+    "learned": 3,
+    "errors": 2,
+    "elapsed_sec": 227.3,
+    "timestamp": "2026-04-15T10:06:20Z"
+  },
+  {
+    "cycle": 101,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 93.2,
+    "timestamp": "2026-04-15T10:37:54Z"
+  },
+  {
+    "cycle": 102,
+    "learned": 0,
+    "errors": 10,
+    "elapsed_sec": 21968.1,
+    "timestamp": "2026-04-15T17:20:07Z"
+  },
+  {
+    "cycle": 103,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 3585.8,
+    "timestamp": "2026-04-15T19:04:12Z"
+  },
+  {
+    "cycle": 104,
+    "learned": 0,
+    "errors": 5,
+    "elapsed_sec": 11913.5,
+    "timestamp": "2026-04-15T22:54:04Z"
+  },
+  {
+    "cycle": 105,
+    "learned": 2,
+    "errors": 5,
+    "elapsed_sec": 8954.5,
+    "timestamp": "2026-04-16T01:57:47Z"
+  },
+  {
+    "cycle": 106,
+    "learned": 3,
+    "errors": 2,
+    "elapsed_sec": 3388.9,
+    "timestamp": "2026-04-16T03:29:24Z"
+  },
+  {
+    "cycle": 107,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 3958.8,
+    "timestamp": "2026-04-16T05:20:29Z"
+  },
+  {
+    "cycle": 108,
+    "learned": 6,
+    "errors": 4,
+    "elapsed_sec": 6205.3,
+    "timestamp": "2026-04-16T07:37:53Z"
+  },
+  {
+    "cycle": 109,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 96.5,
+    "timestamp": "2026-04-16T08:09:29Z"
+  },
+  {
+    "cycle": 110,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 300.4,
+    "timestamp": "2026-04-16T08:44:30Z"
+  },
+  {
+    "cycle": 111,
+    "learned": 7,
+    "errors": 0,
+    "elapsed_sec": 402.6,
+    "timestamp": "2026-04-16T09:21:12Z"
+  },
+  {
+    "cycle": 112,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 268.1,
+    "timestamp": "2026-04-16T09:55:40Z"
+  },
+  {
+    "cycle": 113,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 100.9,
+    "timestamp": "2026-04-16T10:27:21Z"
+  },
+  {
+    "cycle": 114,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 572.9,
+    "timestamp": "2026-04-16T11:06:54Z"
+  },
+  {
+    "cycle": 115,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 4033.2,
+    "timestamp": "2026-04-16T12:46:05Z"
+  },
+  {
+    "cycle": 116,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 281.3,
+    "timestamp": "2026-04-16T13:20:47Z"
+  },
+  {
+    "cycle": 117,
+    "learned": 7,
+    "errors": 0,
+    "elapsed_sec": 376.9,
+    "timestamp": "2026-04-16T13:57:03Z"
+  },
+  {
+    "cycle": 118,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 253.4,
+    "timestamp": "2026-04-16T14:31:17Z"
+  },
+  {
+    "cycle": 119,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 99.8,
+    "timestamp": "2026-04-16T15:02:57Z"
+  },
+  {
+    "cycle": 120,
+    "learned": 8,
+    "errors": 2,
+    "elapsed_sec": 2435.9,
+    "timestamp": "2026-04-16T16:15:18Z"
+  },
+  {
+    "cycle": 121,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 1911.8,
+    "timestamp": "2026-04-16T17:32:16Z"
+  },
+  {
+    "cycle": 122,
+    "learned": 0,
+    "errors": 5,
+    "elapsed_sec": 14414.4,
+    "timestamp": "2026-04-16T22:06:16Z"
+  },
+  {
+    "cycle": 123,
+    "learned": 1,
+    "errors": 6,
+    "elapsed_sec": 11219.9,
+    "timestamp": "2026-04-17T01:46:44Z"
+  },
+  {
+    "cycle": 124,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 770.5,
+    "timestamp": "2026-04-17T02:31:32Z"
+  },
+  {
+    "cycle": 125,
+    "learned": 1,
+    "errors": 1,
+    "elapsed_sec": 1160.7,
+    "timestamp": "2026-04-17T03:35:01Z"
+  },
+  {
+    "cycle": 126,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 476.2,
+    "timestamp": "2026-04-17T04:26:30Z"
+  },
+  {
+    "cycle": 127,
+    "learned": 1,
+    "errors": 1,
+    "elapsed_sec": 2119.7,
+    "timestamp": "2026-04-17T05:37:20Z"
+  },
+  {
+    "cycle": 128,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 248.0,
+    "timestamp": "2026-04-17T06:11:28Z"
+  },
+  {
+    "cycle": 129,
+    "learned": 7,
+    "errors": 0,
+    "elapsed_sec": 369.2,
+    "timestamp": "2026-04-17T06:47:37Z"
+  },
+  {
+    "cycle": 130,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 296.3,
+    "timestamp": "2026-04-17T07:22:34Z"
+  },
+  {
+    "cycle": 131,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 97.2,
+    "timestamp": "2026-04-17T07:54:11Z"
+  },
+  {
+    "cycle": 132,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 510.1,
+    "timestamp": "2026-04-17T08:32:41Z"
+  },
+  {
+    "cycle": 133,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 114.2,
+    "timestamp": "2026-04-17T09:04:35Z"
+  },
+  {
+    "cycle": 134,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 280.4,
+    "timestamp": "2026-04-17T09:39:15Z"
+  },
+  {
+    "cycle": 135,
+    "learned": 7,
+    "errors": 0,
+    "elapsed_sec": 394.5,
+    "timestamp": "2026-04-17T10:15:50Z"
+  },
+  {
+    "cycle": 136,
+    "learned": 1,
+    "errors": 4,
+    "elapsed_sec": 11919.2,
+    "timestamp": "2026-04-17T14:19:38Z"
+  },
+  {
+    "cycle": 137,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 96.6,
+    "timestamp": "2026-04-17T14:51:15Z"
+  },
+  {
+    "cycle": 138,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 550.1,
+    "timestamp": "2026-04-17T15:30:25Z"
+  },
+  {
+    "cycle": 139,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 101.3,
+    "timestamp": "2026-04-17T16:02:06Z"
+  },
+  {
+    "cycle": 140,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 259.6,
+    "timestamp": "2026-04-17T16:36:26Z"
+  },
+  {
+    "cycle": 141,
+    "learned": 7,
+    "errors": 0,
+    "elapsed_sec": 338.1,
+    "timestamp": "2026-04-17T17:12:04Z"
+  },
+  {
+    "cycle": 142,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 251.1,
+    "timestamp": "2026-04-17T17:46:15Z"
+  },
+  {
+    "cycle": 143,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 88.2,
+    "timestamp": "2026-04-17T18:17:43Z"
+  },
+  {
+    "cycle": 144,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 493.6,
+    "timestamp": "2026-04-17T18:55:57Z"
+  },
+  {
+    "cycle": 145,
+    "learned": 0,
+    "errors": 2,
+    "elapsed_sec": 4779.6,
+    "timestamp": "2026-04-17T20:49:37Z"
+  },
+  {
+    "cycle": 146,
+    "learned": 0,
+    "errors": 5,
+    "elapsed_sec": 12115.5,
+    "timestamp": "2026-04-18T00:52:42Z"
+  },
+  {
+    "cycle": 147,
+    "learned": 6,
+    "errors": 1,
+    "elapsed_sec": 3100.8,
+    "timestamp": "2026-04-18T02:25:52Z"
+  },
+  {
+    "cycle": 148,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 226.9,
+    "timestamp": "2026-04-18T02:59:39Z"
+  },
+  {
+    "cycle": 149,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 89.8,
+    "timestamp": "2026-04-18T03:31:09Z"
+  },
+  {
+    "cycle": 150,
+    "learned": 8,
+    "errors": 2,
+    "elapsed_sec": 4742.8,
+    "timestamp": "2026-04-18T05:21:10Z"
+  },
+  {
+    "cycle": 151,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 86.2,
+    "timestamp": "2026-04-18T05:52:36Z"
+  },
+  {
+    "cycle": 152,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 208.8,
+    "timestamp": "2026-04-18T06:26:05Z"
+  },
+  {
+    "cycle": 153,
+    "learned": 7,
+    "errors": 0,
+    "elapsed_sec": 312.0,
+    "timestamp": "2026-04-18T07:01:17Z"
+  },
+  {
+    "cycle": 154,
+    "learned": 5,
+    "errors": 0,
+    "elapsed_sec": 259.2,
+    "timestamp": "2026-04-18T07:35:36Z"
+  },
+  {
+    "cycle": 155,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 80.9,
+    "timestamp": "2026-04-18T08:06:57Z"
+  },
+  {
+    "cycle": 156,
+    "learned": 10,
+    "errors": 0,
+    "elapsed_sec": 480.1,
+    "timestamp": "2026-04-18T08:44:57Z"
+  },
+  {
+    "cycle": 157,
+    "learned": 2,
+    "errors": 0,
+    "elapsed_sec": 88.1,
+    "timestamp": "2026-04-18T09:16:25Z"
+  }
+]

@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+httpx
+beautifulsoup4
+pydantic
+python-dotenv
+openai
+sse-starlette
+jinja2
